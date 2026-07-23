@@ -1,0 +1,93 @@
+{
+    "policies": [
+        {
+            "name": "Pause containers on screen lock",
+            "event": "SCREEN_LOCK",
+            "action": "PAUSE",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM",
+                "HIGH"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Resume containers on screen unlock",
+            "event": "SCREEN_UNLOCK",
+            "action": "RESUME",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM",
+                "HIGH"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Pause low priority containers on low battery",
+            "event": "BATTERY_LOW",
+            "action": "PAUSE",
+            "target_priorities": [
+                "LOW"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Protect system on critical battery",
+            "event": "BATTERY_CRITICAL",
+            "action": "PAUSE",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Resume battery managed containers on AC power",
+            "event": "POWER_RESTORED",
+            "action": "RESUME",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Pause low priority containers on high CPU",
+            "event": "CPU_HIGH",
+            "action": "PAUSE",
+            "target_priorities": [
+                "LOW"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Resume CPU managed containers after CPU recovery",
+            "event": "CPU_NORMAL",
+            "action": "RESUME",
+            "target_priorities": [
+                "LOW"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Pause containers during memory pressure",
+            "event": "MEMORY_HIGH",
+            "action": "PAUSE",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM"
+            ],
+            "enabled": true
+        },
+        {
+            "name": "Resume memory managed containers after recovery",
+            "event": "MEMORY_NORMAL",
+            "action": "RESUME",
+            "target_priorities": [
+                "LOW",
+                "MEDIUM"
+            ],
+            "enabled": true
+        }
+    ]
+}

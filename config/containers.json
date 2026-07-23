@@ -1,0 +1,11 @@
+{
+    "containers": [
+        {
+            "name": "winorbit-test",
+            "priority": "LOW",
+            "auto_pause": true,
+            "auto_resume": true,
+            "enabled": true
+        }
+    ]
+}

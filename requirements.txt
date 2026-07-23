@@ -1,0 +1,11 @@
+docker
+pywin32
+WMI
+psutil
+fastapi
+uvicorn
+prometheus-client
+sqlalchemy
+pydantic
+python-dotenv
+loguru
